@@ -15,8 +15,9 @@
 #define p1m2 7
 #define p2m2 8
 #define pvelm2 6
-#define tmp_giro 500 
+#define tmp_giro 1500 
 //#define tmp 1000 
+
 
 
 Servo servo;
@@ -68,13 +69,11 @@ Motor me(p1m2, p2m2, pvelm2);
 void esquerda(int v){
   md.frente(v);
   me.tras(v);
-  delay(500);
 }
 
 void direita(int v){
   md.tras(v);
   me.frente(v);
-         delay(500);
 }
 
 void escolherLado(){ 
